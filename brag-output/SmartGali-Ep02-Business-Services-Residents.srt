@@ -1,0 +1,19 @@
+1
+00:00:00,000 --> 00:00:18,220
+Every hyperlocal search runs on a normalized five-level Location Master spanning State, District, City, Pincode, and Locality. Residents save multiple addresses, ensuring shops and technicians only appear where they genuinely serve.
+
+2
+00:00:18,220 --> 00:00:36,530
+Inside the Shops module, local businesses set up full storefronts with product variants, live inventory, monthly discount coupons, and radius-based delivery or pickup options—backed by moderated reviews, lead tracking, and business analytics.
+
+3
+00:00:36,530 --> 00:00:52,420
+On the Services side, verified electricians, plumbers, and AC technicians publish structured listings with tiered packages, optional add-ons, working hours, lunch buffers, and real-time daily slot capacity.
+
+4
+00:00:52,420 --> 00:01:11,210
+Every service visit follows an audited six-step state machine inside Service Booking routes. When a technician arrives at your doorstep, the backend strictly validates a 4-digit numeric doorstep PIN from the resident before the job can transition to started.
+
+5
+00:01:11,210 --> 00:01:32,020
+Payments support both integrated Razorpay checkout with signature verification and webhook reconciliation alongside Cash on Delivery and Pay After Service. And residents can switch over to the Events module to RSVP for local meetups or organize neighbourhood gatherings.

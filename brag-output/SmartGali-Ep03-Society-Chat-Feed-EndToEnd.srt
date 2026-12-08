@@ -1,0 +1,19 @@
+1
+00:00:00,000 --> 00:00:18,310
+Inside the Society tab, committee administrators operate a dedicated governance desk. RWA leaders delegate sub-committee duties, manage resident directories, and control which outside service providers are authorized for campus entry.
+
+2
+00:00:18,310 --> 00:00:40,170
+Five integrated modules digitize gate operations—covering Gates, Guards, Shifts, Visitors, and Helpers. Meanwhile, the Visual Parking Committee screen tracks total, available, EV Fast, and covered bays, linking every allocated parking slot directly to its flat and vehicle.
+
+3
+00:00:40,170 --> 00:00:58,720
+Society complaints follow structured master categories and location types with escalation visibility. Official RWA announcements, community polls, emergency contacts, and document vaults keep vital society records organized permanently.
+
+4
+00:00:58,720 --> 00:01:18,980
+SmartGali's Neighbourhood Feed connects streets and local clubs. Residents watch inline videos, interact through likes, comments, and saved bookmarks, publish photo or video updates in Create Post, and run interest communities with polls and shared media.
+
+5
+00:01:18,980 --> 00:01:54,480
+Let's trace an end-to-end technical workflow inside the Chat module, supporting 1-to-1 messaging, groups, camera photos, and voice notes. Sending a message persists both the message and an Outbox row in one MySQL transaction. After commit, a deduplicated BullMQ worker job checks live Redis presence: online recipients receive instant Socket.IO delivery across server instances, while offline devices automatically get an FCM push alert.

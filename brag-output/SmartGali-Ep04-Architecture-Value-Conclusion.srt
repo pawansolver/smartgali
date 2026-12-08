@@ -1,0 +1,15 @@
+1
+00:00:00,000 --> 00:00:18,790
+Architecturally, SmartGali cleanly separates client apps, real-time API nodes, relational MySQL storage, Redis presence and rate-limit caches, and asynchronous BullMQ workers—so notifications, chats, and analytics never stall user requests.
+
+2
+00:00:18,790 --> 00:00:37,730
+Operations teams get full production visibility: live and readiness health probes across database, Redis, and queues; Prometheus HTTP and SQL timing hooks; graceful local Redis fallbacks; Swagger documentation; and administrative audit trails.
+
+3
+00:00:37,730 --> 00:00:57,990
+By replacing scattered phone numbers, paper registers, and noisy chat threads with structured workflows, SmartGali saves hours every week for residents, brings digital orders and repeat bookings to local shops and technicians, and gives RWAs complete audit clarity.
+
+4
+00:00:57,990 --> 00:01:19,850
+That is the complete end-to-end tour of SmartGali—from user sign-in, local shops, and PIN-verified home services to multi-gate society consoles, visual parking, social feeds, and real-time chat. Download SmartGali today on Google Play using the QR code on screen, and thank you for watching.

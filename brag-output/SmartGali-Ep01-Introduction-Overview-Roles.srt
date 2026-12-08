@@ -1,0 +1,23 @@
+1
+00:00:00,000 --> 00:00:25,490
+Every urban neighbourhood and apartment society in India faces the same daily friction. Important society notices get buried inside chaotic chat forwards, gate entries are still written on paper, and finding verified electricians or nearby shops means guessing random phone numbers. SmartGali solves this in one unified app.
+
+2
+00:00:25,490 --> 00:00:44,380
+SmartGali unites four key participants onto one shared platform: everyday residents and customers, local neighbourhood store owners, verified service partners, and Residential Welfare Associations. Every module talks to the same real-time API.
+
+3
+00:00:44,380 --> 00:01:06,630
+Users sign in seamlessly using email or mobile password login, explore safely as a guest, or complete OTP-verified signup. Behind the scenes, Redis rate limiters protect auth endpoints, JSON Web Tokens maintain sessions, and each device registers its Firebase push token.
+
+4
+00:01:06,630 --> 00:01:28,520
+Inside the Home screen, SmartGali auto-detects your GPS locality or saved flat address. Active kirana orders appear right at the top, followed by verified home services, store offers, and one-tap navigation across Home, Services, Shops, Society, and Chats.
+
+5
+00:01:28,520 --> 00:01:54,220
+SmartGali enforces three strict permission layers. Global authentication middleware separates Super Admins, Platform Admins, Residents, Business Owners, and Service Providers. Meanwhile, Society Policy middleware checks each caller's active membership to compute exact society roles like Owner, Committee Member, or Security Guard.
+
+6
+00:01:54,220 --> 00:02:13,780
+Privacy boundaries are enforced at the file-serving layer too. Uploaded business KYC licenses and technician identity documents sit behind dedicated security middleware so only the verified owner or an authorized administrator can ever inspect them.
